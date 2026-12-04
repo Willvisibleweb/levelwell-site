@@ -88,3 +88,4 @@ button:disabled{opacity:.6;cursor:default}
 
 .plan-hero h1{font-size:54px}.plan-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}.plan-list li{padding-left:28px;position:relative;color:var(--muted)}.plan-list li b{color:var(--ink)}.plan-list li::before{content:'';position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:4px;background:var(--teal)}.plan-hero img{border-radius:18px;box-shadow:var(--shadow);transform:rotate(2deg)}.dl{display:inline-block;margin-top:14px;padding:16px 28px;border-radius:999px;background:#FFB82E;color:var(--ink);font-weight:700;text-decoration:none}.dl[hidden]{display:none}@media(max-width:820px){.plan-hero h1{font-size:40px}}
 #wl[hidden]{display:none}
+.plan-disc{max-width:1000px;margin:0 auto 40px;font-size:14px;color:var(--muted)}
