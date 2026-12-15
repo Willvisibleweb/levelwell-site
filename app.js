@@ -42,6 +42,7 @@
       body: JSON.stringify({ email: v, website: hp.value, source: src, ref: ref })
     }).then(function (r) {
       if (r.ok) {
+        if (window.lwTrack) window.lwTrack('waitlist_signup', { source: document.body.getAttribute('data-source') || 'site' });
         var dl = document.getElementById('dl');
         if (dl && document.body.getAttribute('data-download')) { say('Done! Your plan is ready below. You’re on the waitlist too.', 'ok'); dl.hidden = false; f.hidden = true; }
         else say('You’re on the list. We’ll email you when Levelwell launches.', 'ok');

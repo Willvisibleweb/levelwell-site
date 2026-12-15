@@ -1,0 +1,10 @@
+/* Cookie banner (consent.js). Botanical brand; Reject and Accept get equal weight. */
+.lwc{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:460px;margin-left:auto;background:#112F25;color:#EEF3DF;border-radius:20px;padding:18px 20px;box-shadow:0 18px 40px rgba(10,30,20,.35);font:14px/1.5 'DM Sans','IBM Plex Sans',system-ui,-apple-system,sans-serif}
+.lwc p{margin:0 0 12px}
+.lwc a{color:#C5E4A8;text-decoration:underline;text-underline-offset:3px}
+.lwc-row{display:flex;gap:10px}
+.lwc-row button{flex:1;border-radius:999px;padding:11px 16px;font:700 14px 'DM Sans','IBM Plex Sans',system-ui,sans-serif;cursor:pointer;border:1px solid #C5E4A8}
+.lwc-no{background:transparent;color:#EEF3DF}
+.lwc-yes{background:#C5E4A8;color:#163425}
+.lwc-row button:focus-visible{outline:3px solid #E8BB6D;outline-offset:2px}
+@media (max-width:480px){.lwc{left:10px;right:10px;bottom:10px}}
