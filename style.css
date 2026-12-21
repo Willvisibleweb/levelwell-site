@@ -131,3 +131,4 @@ table.rank td:first-child{color:var(--muted)}
 table.rank a{color:var(--ink)}
 .navlink,.navbtn{white-space:nowrap}
 @media(max-width:480px){.navlinks .navlink[href="/tools/"]{display:none}}
+.nav{gap:14px}
