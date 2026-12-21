@@ -13,6 +13,12 @@
 - [How much protein do you need after stopping a GLP-1?](https://levelwell.co.uk/guides/protein-after-stopping-glp-1/): Why protein and strength training matter after weight loss on Mounjaro, Wegovy or Ozempic, and a common starting guide for how much to aim for.
 - [Why am I so hungry after stopping the jab?](https://levelwell.co.uk/guides/hungry-after-stopping-weight-loss-jabs/): Feeling hungrier after stopping Mounjaro, Wegovy or Ozempic is normal. The reasons, and what helps you feel fuller for longer.
 
+## Free tools
+- [Protein calculator](https://levelwell.co.uk/tools/protein-calculator/): daily protein target in kg or stone, per-meal amount and range, with sources
+- [Maintenance calorie calculator](https://levelwell.co.uk/tools/maintenance-calorie-calculator/): calories to keep weight steady now, and how much lower that is than before weight loss
+- [High-protein yoghurts in the UK, ranked](https://levelwell.co.uk/foods/high-protein-yoghurts-uk/): UK yoghurts, skyr and quark by protein per 100 kcal, from Open Food Facts data; why "Greek style" is not Greek
+- [Protein bars in the UK, ranked](https://levelwell.co.uk/foods/high-protein-bars-uk/): UK protein bars by protein per 100 kcal, from Open Food Facts data
+
 ## App
 - [Levelwell web app (free)](https://levelwell.co.uk/app/): daily plan, protein tracking, weight guardrail and food noise reset
 - [Free 4-week plan after stopping the jab](https://levelwell.co.uk/plan/)
