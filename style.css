@@ -127,6 +127,8 @@ table.rank{border-collapse:collapse;width:100%;font-size:15px;min-width:600px}
 table.rank th,table.rank td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
 table.rank th{font-size:13px;color:var(--muted);font-weight:600;background:var(--wash)}
 table.rank tr:last-child td{border-bottom:0}
+table.rank.vs{min-width:0}
+@media (max-width:480px){table.rank.vs{font-size:14px}table.rank.vs th,table.rank.vs td{padding:10px 8px}}
 table.rank td:first-child{color:var(--muted)}
 table.rank a{color:var(--ink)}
 .navlink,.navbtn{white-space:nowrap}
